@@ -1,1 +1,1 @@
-Hello from branch two i.e., br2
+Hello from git
