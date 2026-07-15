@@ -1,0 +1,4 @@
+Hello World! This is a text file.
+Created on 15th July, 2026.
+File name: file1.txt
+Creator: HIM Shivam Mayank T.E.
